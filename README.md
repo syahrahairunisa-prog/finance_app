@@ -1,3 +1,5 @@
+![Image](https://github.com/user-attachments/assets/f0ddf58e-7e26-4766-b408-0cf561d3d49b)
+
 # financeapp
 
 A new Flutter project.
